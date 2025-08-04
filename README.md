@@ -96,7 +96,7 @@ python PyDFTWatermark.py check "output.png" "watermark.png"
   </tr>
   <tr>
     <td><img src="images/pexels-photo-60628-input.png"></td>
-    <td><img src="images/pexels-photo-60628-output.png"><div></td>
+    <td><img src="images/pexels-photo-60628-output.png"></td>
     <td><img src="images/pexels-photo-60628-watermark.png"></td>
   </tr>
 </table>
